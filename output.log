@@ -1,0 +1,11 @@
+08adc9f0800112024d45
+adc9f08001
+[🚀] Running on port 5001
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.27.96.220:5001
+Press CTRL+C to quit
+127.0.0.1 - - [14/Apr/2026 11:55:27] "GET /add_friend?uid=4424914732&password=REHANN9383U383_08TJ8_BY_SPIDEERIO_GAMING_F9JTK&player_id=9810902977 HTTP/1.1" 200 -
