@@ -18,7 +18,6 @@ import warnings
 #_____________________#
 #________PORT_______#
 #_____________________#
-PORT=5001
 # -----------------------------
 # Security Warnings Disable
 # -----------------------------
@@ -597,11 +596,7 @@ def health_check():
     return jsonify({"status": "healthy", "service": "FreeFire-API"}), 200
 
 # -----------------------------
-# Run Server
 # ----------------------------
 # === Startup ===
-import sys
-
-if __name__ == '__main__':
-    print(f"[🚀] Running on port {PORT}")
-    app.run(host='0.0.0.0', port=PORT, debug=False)
+if __name__ == "__main__":
+    app.run(debug=True)
